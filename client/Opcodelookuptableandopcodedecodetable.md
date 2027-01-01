@@ -14,3 +14,5 @@ Shift+f12 'bytecode corrupted' go to the first xref and decompile it
             }
 ```
 thats it
+"byte_77EAA60" is lookup so its 0x77EAA60
+byte_77EDFE0 is decode so its 0X77EDFE0
